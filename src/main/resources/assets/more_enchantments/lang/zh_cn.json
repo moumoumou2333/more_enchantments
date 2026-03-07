@@ -1,0 +1,20 @@
+{
+
+    "itemGroup.more_enchantments.main": "更多附魔",
+
+    "block.more_enchantments.better_anvil": "铁砧",
+    "block.more_enchantments.disenchanting_table": "祛魔台",
+
+    "enchantment.more_enchantments.butcher": "屠夫",
+    "enchantment.more_enchantments.lifesteal": "生命窃取",
+    "enchantment.more_enchantments.steadfastness": "坚定",
+
+    "enchantment.more_enchantments.synergystrike": "协击",
+
+    "enchantment.more_enchantments.oreveinmining": "连锁采矿",
+    "enchantment.more_enchantments.omtexcavation": "1×2挖掘",
+    "enchantment.more_enchantments.tmtexcavation": "3×3挖掘",
+
+    "enchantment.more_enchantments.smelting": "冶炼"
+
+}

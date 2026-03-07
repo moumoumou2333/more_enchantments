@@ -1,0 +1,13 @@
+{
+    "oreveinmining": {
+        "max_depth": 16
+    },
+    "omtexcavation": {
+        "up": false
+    },
+    "disenchantingtablerenderer": {
+        "display": true,
+        "color": "white",
+        "color_iscursed": "red"
+    }
+}

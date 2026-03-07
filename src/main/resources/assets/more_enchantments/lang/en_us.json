@@ -1,0 +1,20 @@
+{
+
+    "itemGroup.more_enchantments.main": "More Enchantments",
+
+    "block.more_enchantments.better_anvil": "Anvil",
+    "block.more_enchantments.disenchanting_table": "Disenchanting Table",
+
+    "enchantment.more_enchantments.butcher": "Butcher",
+    "enchantment.more_enchantments.lifesteal": "Life Steal",
+    "enchantment.more_enchantments.steadfastness": "Steadfastness",
+
+    "enchantment.more_enchantments.synergystrike": "Synergy Strike",
+
+    "enchantment.more_enchantments.oreveinmining": "Ore Vein Mining",
+    "enchantment.more_enchantments.omtexcavation": "1×2 Excavation",
+    "enchantment.more_enchantments.tmtexcavation": "3×3 Excavation",
+
+    "enchantment.more_enchantments.smelting": "Smelting"
+
+}

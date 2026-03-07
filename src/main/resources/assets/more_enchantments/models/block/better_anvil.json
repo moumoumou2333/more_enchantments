@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/anvil",
+  "textures": {
+    "body": "more_enchantments:block/better_anvil",
+    "top": "more_enchantments:block/better_anvil_top"
+  }
+}

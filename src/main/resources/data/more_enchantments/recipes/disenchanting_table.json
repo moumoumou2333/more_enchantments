@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:obsidian"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "C": {
+      "item": "minecraft:enchanting_table"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "E": {
+      "item": "minecraft:grindstone"
+    }
+  },
+  "pattern": [
+    " B ",
+    "DCD",
+    "AEA"
+  ],
+  "result": {
+    "item": "more_enchantments:disenchanting_table"
+  },
+  "show_notification": true
+}

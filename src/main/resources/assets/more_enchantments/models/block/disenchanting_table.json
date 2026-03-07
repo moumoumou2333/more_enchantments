@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:block/enchanting_table",
+    "textures": {
+        "top": "more_enchantments:block/disenchanting_table_top",
+        "side": "more_enchantments:block/disenchanting_table_side"
+    }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "C": {
+      "item": "minecraft:anvil"
+    }
+  },
+  "pattern": [
+    "BBB",
+    " C ",
+    "AAA"
+  ],
+  "result": {
+    "item": "more_enchantments:better_anvil"
+  },
+  "show_notification": true
+}

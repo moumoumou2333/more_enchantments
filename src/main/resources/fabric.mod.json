@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "more_enchantments",
+	"version": "${version}",
+	"name": "More Enchantments",
+	"description": "Add more enchantments",
+	"authors": [
+		"moumoumou2333"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/m23_more_enchantments",
+		"sources": "https://github.com/moumoumou2333/more_enchantments"
+	},
+	"license": "MIT License",
+	"icon": "assets/more_enchantments/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.moumoumou2333.MoreEnchantments"
+		],
+		"client": [
+			"com.moumoumou2333.MoreEnchantmentsClient"
+		]
+	},
+	"mixins": [
+		"more_enchantments.mixins.json",
+		{
+			"config": "more_enchantments.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"m23_lib": ">=${m23_lib_version}"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
